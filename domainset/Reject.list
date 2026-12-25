@@ -222188,6 +222188,8 @@ yuyin-httpdns.gslb.yy.com
 .tagman.britishairways.com
 .ct.pinterest.com
 .incoming.telemetry.mozilla.org
+.pa.cdn.uis.awsstatic.com
+.monitoring.senpai.house
 .px.washingtonpost.com
 .rt.hwupgrade.it
 .matomo.5element.by
@@ -229119,8 +229121,11 @@ yuyin-httpdns.gslb.yy.com
 .stat.pravdafrance.com
 .telemetry.dzen.ru
 .gtm.temu.com
-.log.shortbread.analytics.console.aws.a2z.com
+.log.shortbread.console.api.aws
 .log.shortbread.aws.dev
+.shortbread.analytics.console.aws.a2z.com
+.tools.shortbread.panorama.console.api.aws
+.d2c.aws.amazon.com
 .minerva.devices.a2z.com
 .s.pie.org
 .t.pie.org
@@ -234112,6 +234117,7 @@ yuyin-httpdns.gslb.yy.com
 .friendlycrayon.com
 .friendlyfold.com
 .friendlylook.com
+.friskyfever.com
 .frogator.com
 .fronttoad.com
 .frozekitchen.com
@@ -234121,11 +234127,15 @@ yuyin-httpdns.gslb.yy.com
 .fuelfever.net
 .fuelinspector.com
 .fuelreaction.com
+.fullpeek.com
 .fullrestore.net
 .fumblingform.com
 .functionalcrown.com
 .functionalfeather.com
+.fundguidebook.com
+.fundsrevealed.com
 .funkpit.com
+.funnyhobby.com
 .funoverbored.com
 .funoverflow.com
 .funtoyplanet.com
@@ -234572,6 +234582,7 @@ yuyin-httpdns.gslb.yy.com
 .manateemotors.com
 .mangamad.com
 .manilazoo.com
+.mansempire.com
 .manydiamonds.com
 .manyfishes.com
 .mapbasin.com
@@ -234732,6 +234743,7 @@ yuyin-httpdns.gslb.yy.com
 .newscompiler.com
 .newsuccesssecret.com
 .newsvehicles.com
+.nextfemale.com
 .nextsmarty.com
 .nexttopchef.com
 .nicefollows.com
@@ -234953,6 +234965,7 @@ yuyin-httpdns.gslb.yy.com
 .popmixradio.com
 .popplantation.com
 .porksoda.com
+.poshtubs.com
 .possibleboats.com
 .possiblepencil.com
 .potatoinvention.com
@@ -235176,6 +235189,7 @@ yuyin-httpdns.gslb.yy.com
 .rollconnection.com
 .roosteasy.com
 .roseincome.com
+.rotproof.com
 .rottenray.com
 .routebug.com
 .rovememoirs.com
@@ -235326,6 +235340,7 @@ yuyin-httpdns.gslb.yy.com
 .shockinggrass.com
 .shockingship.com
 .shoeboxclubhouse.com
+.showntour.com
 .showsteel.com
 .shredform.com
 .shredquiz.com
@@ -235399,6 +235414,7 @@ yuyin-httpdns.gslb.yy.com
 .smoggysongs.com
 .smoggystation.com
 .smoketester.com
+.snackmittens.com
 .snacksalive.com
 .snacktoken.com
 .snakenecklace.com
@@ -235601,6 +235617,7 @@ yuyin-httpdns.gslb.yy.com
 .suggestionbridge.com
 .sulkycook.com
 .summerobject.com
+.summerroofer.com
 .sunflaggroup.com
 .sunlong.net
 .sunnylettings.com
@@ -235900,6 +235917,7 @@ yuyin-httpdns.gslb.yy.com
 .vocalsure.com
 .voicepins.com
 .voicewinds.com
+.voidcolor.com
 .voidgoo.com
 .volatileprofit.com
 .volatilevessel.com
