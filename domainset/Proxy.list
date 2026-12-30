@@ -13,6 +13,7 @@ adblogger.vk.ru
 adeventtracker.spotify.com
 adfstat.yandex.ru
 adobeereg.com
+ads-api.twitter.com
 ads-gate.wildberries.ru
 ads-img.mozilla.org
 ads-integration.rustore.ru
@@ -102,7 +103,6 @@ courses.myecnu.org
 crl.versign.net
 databank.worldbank.org
 datarouter.apps.netherrealm.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 deribit.cdn.prismic.io
 deutschewelle.h-cdn.com
@@ -131,7 +131,6 @@ informer.yandex.ru
 licdn.cn.cdn20.com
 link.theplatform.com
 live-patreon-marketing.pantheonsite.io
-live.applicationinsights.azure.com
 log.strm.yandex.ru
 loyalnost-adv.ozon.ru
 marketing-info.wildberries.ru
@@ -223,6 +222,8 @@ stats.dev.telega.info
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
+stats.wordpress.com
+stats.wp.com
 stdtime.gov.hk
 straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 supercell.helpshift.com
@@ -1180,10 +1181,13 @@ zftksc.launches.appsflyersdk.com
 .adporn.cc
 .adpornu.xyz
 .ads-api.duolingo.com
+.ads-api.tiktok.com
 .ads-pixiv.net
+.ads-sg.tiktok.com
 .ads-twitter.com
 .ads-twitter.com
 .ads.sber.ru
+.ads.tiktok.com
 .ads.viqeo.tv
 .ads.yahoo.com
 .ads.yandex.ru
@@ -1997,6 +2001,7 @@ zftksc.launches.appsflyersdk.com
 .analtime.org
 .analvids.com
 .analytics-alv.google.com
+.analytics-sg.tiktok.com
 .analytics.cloud.unity3d.com
 .analytics.facebook.com
 .analytics.tiktok.com
@@ -2508,6 +2513,7 @@ zftksc.launches.appsflyersdk.com
 .applezh.com
 .applf.com
 .applfe.com
+.applicationinsights.azure.com
 .applicationinsights.io
 .applicationinsights.net
 .applle.com
@@ -12717,7 +12723,6 @@ zftksc.launches.appsflyersdk.com
 .imtintl.com
 .imzog.com
 .in-bank.ru
-.in.applicationinsights.azure.com
 .inaporn.com
 .inasian.club
 .inbox.ru
@@ -12880,6 +12885,7 @@ zftksc.launches.appsflyersdk.com
 .institut-tibetain.org
 .instituteofwar.org
 .insuyo.xyz
+.int-azure-api.net
 .intagram.com
 .intagrm.com
 .intc.com
@@ -16749,6 +16755,7 @@ zftksc.launches.appsflyersdk.com
 .namethatpornad.com
 .namu.wiki
 .nan-net.com
+.nano.org
 .nanopool.org
 .nantobank.co.jp
 .nanyang.com
@@ -20051,6 +20058,7 @@ zftksc.launches.appsflyersdk.com
 .regiongold.com
 .registerhulu.com
 .registeridm.com
+.regprivate.ru
 .reiporno.com
 .relap.mail.ru
 .relateiq.com
@@ -21955,6 +21963,7 @@ zftksc.launches.appsflyersdk.com
 .starott.com
 .starp2p.com
 .starplus.com
+.starrails.com
 .starship-ent.com
 .starsze.icu
 .start.com
@@ -23858,6 +23867,7 @@ zftksc.launches.appsflyersdk.com
 .usvimosquito.com
 .usvimosquitoproject.com
 .utdstc.com
+.utopia.cool
 .utopianpal.com
 .uug22.com
 .uug23.com
@@ -24576,6 +24586,7 @@ zftksc.launches.appsflyersdk.com
 .vmwservices.com
 .vmwxw.com
 .vnanchoi.ca
+.vneshtbank.ru
 .vnet.link
 .vnware.net
 .voa.gov
@@ -25340,6 +25351,7 @@ zftksc.launches.appsflyersdk.com
 .wimpmusic.com
 .windows
 .windows-int.net
+.windows-ppe.net
 .windows.com
 .windows.net
 .windows.nl
